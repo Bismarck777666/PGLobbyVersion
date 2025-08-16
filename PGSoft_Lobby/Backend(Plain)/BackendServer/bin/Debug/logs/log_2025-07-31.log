@@ -1,0 +1,933 @@
+[2025-07-31 09:31:01.4942] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 09:31:03.0067] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 09:31:03.5169] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 09:31:03.5169] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 09:31:03.5329] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 09:31:03.5498] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 09:31:03.5658] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 09:31:03.6484] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 09:31:03.6484] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 09:31:03.6643] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 09:31:03.7870] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 09:31:04.3526] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 09:31:05.4208] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 09:33:11.3763] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 09:33:11.4621] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.Data.SqlClient.SqlException (0x80131904): Trying to pass a table-valued parameter with 2 column(s) where the corresponding user-defined table type requires 1 column(s).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at System.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, String endMethod, Boolean isInternal)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 132
+ClientConnectionId:fc75fb20-0ceb-4c34-ae8b-697f8264f3b4
+Error Number:500,State:1,Class:16 
+[2025-07-31 09:33:39.9065] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.Data.SqlClient.SqlException (0x80131904): Trying to pass a table-valued parameter with 2 column(s) where the corresponding user-defined table type requires 1 column(s).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at System.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, String endMethod, Boolean isInternal)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 132
+ClientConnectionId:fc75fb20-0ceb-4c34-ae8b-697f8264f3b4
+Error Number:500,State:1,Class:16 
+[2025-07-31 09:34:10.3866] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.Data.SqlClient.SqlException (0x80131904): Trying to pass a table-valued parameter with 2 column(s) where the corresponding user-defined table type requires 1 column(s).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at System.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, String endMethod, Boolean isInternal)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 132
+ClientConnectionId:fc75fb20-0ceb-4c34-ae8b-697f8264f3b4
+Error Number:500,State:1,Class:16 
+[2025-07-31 09:35:40.6971] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.Data.SqlClient.SqlException (0x80131904): Trying to pass a table-valued parameter with 2 column(s) where the corresponding user-defined table type requires 1 column(s).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at System.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, String endMethod, Boolean isInternal)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 132
+ClientConnectionId:fc75fb20-0ceb-4c34-ae8b-697f8264f3b4
+Error Number:500,State:1,Class:16 
+[2025-07-31 09:38:15.2059] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.Data.SqlClient.SqlException (0x80131904): Trying to pass a table-valued parameter with 2 column(s) where the corresponding user-defined table type requires 1 column(s).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at System.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, String endMethod, Boolean isInternal)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 132
+ClientConnectionId:fc75fb20-0ceb-4c34-ae8b-697f8264f3b4
+Error Number:500,State:1,Class:16 
+[2025-07-31 09:39:17.1609] [ERROR] [BackendServer.HTTPService.HTTPWorkActor] Exception has been occurred in HTTPWorkActor::onFromMessage Akka.Actor.AskTimeoutException: Timeout after 00:00:10 seconds
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Akka.Actor.Futures.<Ask>d__8.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Akka.Actor.Futures.<Ask>d__6`1.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   at BackendServer.HTTPService.HTTPWorkActor.<onFromMessage>d__5.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\HTTPService\HTTPWorkActor.cs:line 88 
+[2025-07-31 09:39:49.3717] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 09:39:49.6420] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 09:39:49.7826] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 09:39:49.7826] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 09:39:49.7956] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 09:39:49.8106] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 09:39:49.8235] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 09:39:49.8794] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 09:39:49.8824] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 09:39:49.8824] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 09:39:49.8963] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 09:39:50.0983] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 09:39:50.5370] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 09:40:00.8413] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 09:40:01.0868] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.Data.SqlClient.SqlException (0x80131904): Trying to pass a table-valued parameter with 2 column(s) where the corresponding user-defined table type requires 1 column(s).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at System.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, String endMethod, Boolean isInternal)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 132
+ClientConnectionId:4691508f-b83c-42f1-9bf5-3af35bffa050
+Error Number:500,State:1,Class:16 
+[2025-07-31 09:50:42.1190] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 09:50:42.3843] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 09:50:42.5359] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 09:50:42.5369] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 09:50:42.5369] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 09:50:42.5638] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 09:50:42.5787] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 09:50:42.6276] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 09:50:42.6276] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 09:50:42.6346] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 09:50:42.6535] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 09:50:42.8443] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 09:50:43.2802] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 09:50:54.7835] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 09:50:55.8307] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.Data.SqlClient.SqlException (0x80131904): Trying to pass a table-valued parameter with 2 column(s) where the corresponding user-defined table type requires 1 column(s).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at System.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, String endMethod, Boolean isInternal)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 132
+ClientConnectionId:135c3b49-cf75-471c-bc3d-6c63dacce84d
+Error Number:500,State:1,Class:16 
+[2025-07-31 09:50:59.9217] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.Data.SqlClient.SqlException (0x80131904): Trying to pass a table-valued parameter with 2 column(s) where the corresponding user-defined table type requires 1 column(s).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at System.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, String endMethod, Boolean isInternal)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 132
+ClientConnectionId:135c3b49-cf75-471c-bc3d-6c63dacce84d
+Error Number:500,State:1,Class:16 
+[2025-07-31 09:52:44.6021] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 09:52:44.9063] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 09:52:45.0576] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 09:52:45.0576] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 09:52:45.0715] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 09:52:45.0875] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 09:52:45.0875] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 09:52:45.1857] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 09:52:45.1857] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 09:52:45.1857] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 09:52:45.2027] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 09:52:45.4003] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 09:52:45.8360] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 09:52:50.1655] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 09:53:43.5313] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [52848.2388] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 09:53:48.6652] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [4021.7935] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 09:53:54.4112] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [5744.9801] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 09:53:57.1131] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [2702.8786] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 09:53:59.4744] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [2360.3709] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 09:54:35.5472] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 09:54:35.8384] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 09:54:35.9860] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 09:54:35.9860] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 09:54:35.9990] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 09:54:36.0159] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 09:54:36.0628] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 09:54:36.1207] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 09:54:36.1207] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 09:54:36.1337] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 09:54:36.1337] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 09:54:36.3455] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 09:54:36.7835] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 09:54:52.2188] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 09:54:52.3916] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.Data.SqlClient.SqlException (0x80131904): Trying to pass a table-valued parameter with 2 column(s) where the corresponding user-defined table type requires 1 column(s).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at System.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, String endMethod, Boolean isInternal)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 132
+ClientConnectionId:824e7d5e-cd8a-4d5c-8ab9-393efe46d049
+Error Number:500,State:1,Class:16 
+[2025-07-31 09:54:58.5613] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.Data.SqlClient.SqlException (0x80131904): Trying to pass a table-valued parameter with 2 column(s) where the corresponding user-defined table type requires 1 column(s).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at System.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, String endMethod, Boolean isInternal)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 132
+ClientConnectionId:824e7d5e-cd8a-4d5c-8ab9-393efe46d049
+Error Number:500,State:1,Class:16 
+[2025-07-31 09:55:32.0114] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 09:55:32.3087] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 09:55:32.4664] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 09:55:32.4664] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 09:55:32.4794] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 09:55:32.4943] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 09:55:32.5065] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 09:55:32.5669] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 09:55:32.5679] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 09:55:32.5679] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 09:55:32.5888] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 09:55:32.7891] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 09:55:33.2159] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 09:55:44.3167] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [10770.8558] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 09:55:46.5941] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [2277.3682] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 09:55:49.7850] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [3190.9392] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 09:55:57.5165] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [6721.2441] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 09:56:41.9537] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 09:56:45.3278] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [3168.253] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 09:56:59.5999] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [9628.8662] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 09:57:03.6255] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [2536.0909] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 09:57:31.7107] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [24735.0159] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 09:57:41.9352] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [6224.7412] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 10:56:01.3074] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [3499265.8693] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 10:56:01.3318] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.Data.SqlClient.SqlException (0x80131904): Trying to pass a table-valued parameter with 2 column(s) where the corresponding user-defined table type requires 1 column(s).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at System.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, String endMethod, Boolean isInternal)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at System.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext()
+ClientConnectionId:0dce30e5-c539-4264-92cf-1b4c35a178e4
+Error Number:500,State:1,Class:16 
+[2025-07-31 10:56:01.4167] [INFO] [BackendServer.UserActor] devuser001 user has been logged out 
+[2025-07-31 10:56:03.9643] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.ArgumentException: Input array is longer than the number of columns in this table.
+   at System.Data.DataTable.NewRecordFromArray(Object[] value)
+   at System.Data.DataRowCollection.Add(Object[] values)
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() 
+[2025-07-31 10:56:25.3937] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 10:56:25.7138] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 10:56:25.8827] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 10:56:25.8827] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 10:56:25.8963] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 10:56:25.9120] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 10:56:25.9120] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 10:56:25.9676] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 10:56:25.9676] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 10:56:25.9813] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 10:56:25.9813] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 10:56:26.2048] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 10:56:26.6391] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 10:56:41.0364] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 10:56:41.1223] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.ArgumentException: Input array is longer than the number of columns in this table.
+   at System.Data.DataTable.NewRecordFromArray(Object[] value)
+   at System.Data.DataRowCollection.Add(Object[] values)
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 115 
+[2025-07-31 10:56:42.1369] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.ArgumentException: Input array is longer than the number of columns in this table.
+   at System.Data.DataTable.NewRecordFromArray(Object[] value)
+   at System.Data.DataRowCollection.Add(Object[] values)
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 115 
+[2025-07-31 10:56:43.1565] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.ArgumentException: Input array is longer than the number of columns in this table.
+   at System.Data.DataTable.NewRecordFromArray(Object[] value)
+   at System.Data.DataRowCollection.Add(Object[] values)
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 115 
+[2025-07-31 10:56:44.1740] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.ArgumentException: Input array is longer than the number of columns in this table.
+   at System.Data.DataTable.NewRecordFromArray(Object[] value)
+   at System.Data.DataRowCollection.Add(Object[] values)
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 115 
+[2025-07-31 10:56:45.1932] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.ArgumentException: Input array is longer than the number of columns in this table.
+   at System.Data.DataTable.NewRecordFromArray(Object[] value)
+   at System.Data.DataRowCollection.Add(Object[] values)
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 115 
+[2025-07-31 10:56:46.2067] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.ArgumentException: Input array is longer than the number of columns in this table.
+   at System.Data.DataTable.NewRecordFromArray(Object[] value)
+   at System.Data.DataRowCollection.Add(Object[] values)
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 115 
+[2025-07-31 10:56:47.2236] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.ArgumentException: Input array is longer than the number of columns in this table.
+   at System.Data.DataTable.NewRecordFromArray(Object[] value)
+   at System.Data.DataRowCollection.Add(Object[] values)
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 115 
+[2025-07-31 10:56:48.2323] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.ArgumentException: Input array is longer than the number of columns in this table.
+   at System.Data.DataTable.NewRecordFromArray(Object[] value)
+   at System.Data.DataRowCollection.Add(Object[] values)
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 115 
+[2025-07-31 10:56:49.2469] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker while updating player states : System.ArgumentException: Input array is longer than the number of columns in this table.
+   at System.Data.DataTable.NewRecordFromArray(Object[] value)
+   at System.Data.DataRowCollection.Add(Object[] values)
+   at BackendServer.Database.DBWriteWorker.<updatePlayerStates>d__7.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 115 
+[2025-07-31 10:57:26.3906] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 10:57:26.6638] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 10:57:26.8229] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 10:57:26.8229] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 10:57:26.8366] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 10:57:26.8512] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 10:57:26.8698] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 10:57:26.9176] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 10:57:26.9176] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 10:57:26.9322] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 10:57:26.9322] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 10:57:27.1772] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 10:57:27.6184] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 11:18:42.8873] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 11:18:44.0595] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 11:18:44.4821] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 11:18:44.4821] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 11:18:44.4958] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 11:18:44.5133] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 11:18:44.5280] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 11:18:44.5826] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 11:18:44.5855] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 11:18:44.5855] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 11:18:44.6890] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 11:18:45.1887] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 11:18:46.0554] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 11:18:54.9228] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 11:20:01.4395] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:02.5049] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:03.5610] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:04.6262] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:05.6882] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:06.7338] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:07.7924] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:08.8563] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:09.9138] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:10.9680] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:12.0233] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:13.0735] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:14.1288] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:15.1801] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:16.2527] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:17.3187] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:18.3788] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:19.4310] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:20:20.4915] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory System.InvalidOperationException: The given value of type String from the data source cannot be converted to type int of the specified target column. ---> System.FormatException: Failed to convert parameter value from a String to a Int32. ---> System.FormatException: Input string was not in a correct format.
+   at System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   at System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   at System.String.System.IConvertible.ToInt32(IFormatProvider provider)
+   at System.Convert.ChangeType(Object value, Type conversionType, IFormatProvider provider)
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlParameter.CoerceValue(Object value, MetaType destinationType, Boolean& coercedToDataFeed, Boolean& typeChanged, Boolean allowStreaming)
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   --- End of inner exception stack trace ---
+   at System.Data.SqlClient.SqlBulkCopy.ConvertValue(Object value, _SqlMetaData metadata, Boolean isNull, Boolean& isSqlType, Boolean& coercedToDataFeed)
+   at System.Data.SqlClient.SqlBulkCopy.ReadWriteColumnValueAsync(Int32 col)
+   at System.Data.SqlClient.SqlBulkCopy.CopyColumnsAsync(Int32 col, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyRowsAsync(Int32 rowsSoFar, Int32 totalRows, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsyncContinued(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.CopyBatchesAsync(BulkCopySimpleResultSet internalResults, String updateBulkCommandText, CancellationToken cts, TaskCompletionSource`1 source)
+   at System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 262 
+[2025-07-31 11:26:56.3438] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 11:26:56.6464] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 11:26:56.8191] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 11:26:56.8191] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 11:26:56.8191] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 11:26:56.8465] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 11:26:56.8592] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 11:26:56.9041] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 11:26:56.9041] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 11:26:56.9167] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 11:26:56.9167] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 11:26:57.1402] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 11:26:57.5736] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 11:27:24.1226] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 11:28:03.8226] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 11:28:04.1018] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 11:28:04.2491] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 11:28:04.2491] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 11:28:04.2648] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 11:28:04.2833] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 11:28:04.3155] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 11:28:04.3497] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 11:28:04.3497] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 11:28:04.3653] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 11:28:04.3653] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 11:28:04.6112] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 11:28:05.0534] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 11:28:16.6230] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 11:34:16.4590] [INFO] [BackendServer.UserActor] devuser001 user has been logged out 
+[2025-07-31 11:49:14.6698] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 11:54:21.3040] [INFO] [BackendServer.UserActor] devuser001 user has been logged out 
+[2025-07-31 12:00:30.1143] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 12:00:30.3766] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 12:00:30.5272] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 12:00:30.5272] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 12:00:30.5402] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 12:00:30.5562] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 12:00:30.5562] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 12:00:30.6169] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 12:00:30.6169] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 12:00:30.6169] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 12:00:30.6319] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 12:00:30.8416] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 12:00:31.3403] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 12:00:46.2555] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 12:01:02.5252] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [6580.9276] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-31 12:02:58.7740] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 12:02:59.0762] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 12:02:59.2509] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 12:02:59.2509] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 12:02:59.2634] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 12:02:59.2804] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 12:02:59.3033] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 12:02:59.3572] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 12:02:59.3572] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 12:02:59.3572] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 12:02:59.3741] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 12:02:59.5978] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 12:03:00.0344] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 12:03:18.8516] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 12:09:29.2019] [INFO] [BackendServer.UserActor] devuser001 user has been logged out 
+[2025-07-31 12:55:45.4653] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 12:55:45.8000] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 12:55:45.9516] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 12:55:45.9516] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 12:55:45.9645] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 12:55:45.9788] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 12:55:45.9788] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 12:55:46.0536] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 12:55:46.0536] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 12:55:46.0715] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 12:55:46.0715] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 12:55:46.3078] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 12:55:46.7430] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 12:56:10.9780] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 13:02:02.9498] [INFO] [BackendServer.UserActor] devuser001 user has been logged out 
+[2025-07-31 13:04:13.1040] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 13:04:13.3683] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 13:04:13.5705] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 13:04:13.5705] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 13:04:13.5845] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 13:04:13.6002] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 13:04:13.6192] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 13:04:13.6694] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 13:04:13.6694] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 13:04:13.6884] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 13:04:13.6884] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 13:04:13.9098] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 13:04:14.3432] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 13:04:27.3721] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 13:12:42.2116] [INFO] [BackendServer.UserActor] devuser001 user has been logged out 
+[2025-07-31 17:15:32.9425] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 17:15:33.2587] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 17:15:33.4092] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 17:15:33.4092] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 17:15:33.4232] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 17:15:33.4391] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 17:15:33.4531] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 17:15:33.4990] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 17:15:33.4990] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 17:15:33.5159] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 17:15:33.5349] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 17:15:33.7403] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 17:15:34.1697] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 17:15:59.2453] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 17:36:15.2941] [INFO] [BackendServer.UserActor] devuser001 user has been logged out 
+[2025-07-31 17:42:24.9161] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-31 17:42:25.2053] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-31 17:42:25.3479] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 17:42:25.3489] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-31 17:42:25.3489] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-31 17:42:25.3748] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-31 17:42:25.3855] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-31 17:42:25.4304] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-31 17:42:25.4304] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-31 17:42:25.4474] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-31 17:42:25.4474] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-31 17:42:25.6680] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-31 17:42:26.1092] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-31 17:43:08.3162] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 17:48:09.5001] [INFO] [BackendServer.UserActor] devuser001 user has been logged out 
+[2025-07-31 17:50:12.8631] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-07-31 17:55:14.1034] [INFO] [BackendServer.UserActor] devuser001 user has been logged out 

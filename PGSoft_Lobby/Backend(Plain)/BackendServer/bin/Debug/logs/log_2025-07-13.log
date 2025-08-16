@@ -1,0 +1,11 @@
+[2025-07-13 00:23:01.2250] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-13 00:23:03.6701] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-13 00:23:04.3568] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-13 00:23:04.3568] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-13 00:23:04.3757] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-13 00:23:04.3937] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-13 00:23:04.4111] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-13 00:23:04.4650] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-13 00:23:04.4650] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-13 00:23:04.4939] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-13 00:23:04.7637] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 

@@ -1,0 +1,124 @@
+[2025-08-10 17:07:03.5364] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-08-10 17:07:05.8151] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-08-10 17:07:06.4335] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-08-10 17:07:06.4355] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-08-10 17:07:06.4544] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-08-10 17:07:06.4744] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-08-10 17:07:06.4993] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-08-10 17:07:06.5552] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-08-10 17:07:06.5552] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-08-10 17:07:06.5711] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-08-10 17:07:07.5132] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-08-10 17:07:08.1885] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-08-10 17:07:09.6542] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-08-10 17:09:54.1605] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 
+[2025-08-10 17:20:13.6406] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-08-10 17:20:13.9498] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-08-10 17:20:14.0984] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-08-10 17:20:14.0984] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-08-10 17:20:14.1124] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-08-10 17:20:14.1313] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-08-10 17:20:14.1782] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-08-10 17:20:14.2201] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-08-10 17:20:14.2201] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-08-10 17:20:14.2331] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-08-10 17:20:14.3059] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-08-10 17:20:14.6001] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-08-10 17:20:15.0533] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-08-10 17:20:15.2002] [ERROR] [Akka.Actor.OneForOneStrategy] Exception has been thrown by the target of an invocation. System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.Net.HttpListenerException: The process cannot access the file because it is being used by another process
+   at System.Net.HttpListener.AddAllPrefixes()
+   at System.Net.HttpListener.Start()
+   at Microsoft.Owin.Host.HttpListener.OwinHttpListener.Start(HttpListener listener, Func`2 appFunc, IList`1 addresses, IDictionary`2 capabilities, Func`2 loggerFactory)
+   at Microsoft.Owin.Host.HttpListener.OwinServerFactory.Create(Func`2 app, IDictionary`2 properties)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Object[] arguments, Signature sig, Boolean constructor)
+   at System.Reflection.RuntimeMethodInfo.UnsafeInvokeInternal(Object obj, Object[] parameters, Object[] arguments)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Owin.Hosting.ServerFactory.ServerFactoryAdapter.Create(IAppBuilder builder)
+   at Microsoft.Owin.Hosting.Engine.HostingEngine.StartServer(StartContext context)
+   at Microsoft.Owin.Hosting.Engine.HostingEngine.Start(StartContext context)
+   at Microsoft.Owin.Hosting.Starter.DirectHostingStarter.Start(StartOptions options)
+   at Microsoft.Owin.Hosting.Starter.HostingStarter.Start(StartOptions options)
+   at Microsoft.Owin.Hosting.WebApp.StartImplementation(IServiceProvider services, StartOptions options)
+   at Microsoft.Owin.Hosting.WebApp.Start(StartOptions options)
+   at Microsoft.Owin.Hosting.WebApp.Start[TStartup](StartOptions options)
+   at Microsoft.Owin.Hosting.WebApp.Start[TStartup](String url)
+   at BackendServer.BootstrapActor.<onDBReady>d__10.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\BootstrapActor.cs:line 80
+[2025-08-10 17:20:23.9000] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-08-10 17:20:24.1642] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-08-10 17:20:24.3250] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-08-10 17:20:24.3260] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-08-10 17:20:24.3260] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-08-10 17:20:24.3549] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-08-10 17:20:24.3669] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-08-10 17:20:24.4242] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-08-10 17:20:24.4242] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-08-10 17:20:24.4401] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-08-10 17:20:24.4401] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-08-10 17:20:24.6673] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-08-10 17:20:25.1034] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-08-10 17:20:25.2429] [ERROR] [Akka.Actor.OneForOneStrategy] Exception has been thrown by the target of an invocation. System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.Net.HttpListenerException: The process cannot access the file because it is being used by another process
+   at System.Net.HttpListener.AddAllPrefixes()
+   at System.Net.HttpListener.Start()
+   at Microsoft.Owin.Host.HttpListener.OwinHttpListener.Start(HttpListener listener, Func`2 appFunc, IList`1 addresses, IDictionary`2 capabilities, Func`2 loggerFactory)
+   at Microsoft.Owin.Host.HttpListener.OwinServerFactory.Create(Func`2 app, IDictionary`2 properties)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Object[] arguments, Signature sig, Boolean constructor)
+   at System.Reflection.RuntimeMethodInfo.UnsafeInvokeInternal(Object obj, Object[] parameters, Object[] arguments)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Owin.Hosting.ServerFactory.ServerFactoryAdapter.Create(IAppBuilder builder)
+   at Microsoft.Owin.Hosting.Engine.HostingEngine.StartServer(StartContext context)
+   at Microsoft.Owin.Hosting.Engine.HostingEngine.Start(StartContext context)
+   at Microsoft.Owin.Hosting.Starter.DirectHostingStarter.Start(StartOptions options)
+   at Microsoft.Owin.Hosting.Starter.HostingStarter.Start(StartOptions options)
+   at Microsoft.Owin.Hosting.WebApp.StartImplementation(IServiceProvider services, StartOptions options)
+   at Microsoft.Owin.Hosting.WebApp.Start(StartOptions options)
+   at Microsoft.Owin.Hosting.WebApp.Start[TStartup](StartOptions options)
+   at Microsoft.Owin.Hosting.WebApp.Start[TStartup](String url)
+   at BackendServer.BootstrapActor.<onDBReady>d__10.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\BootstrapActor.cs:line 80
+[2025-08-10 17:21:18.2589] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-08-10 17:21:18.5432] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-08-10 17:21:18.6900] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-08-10 17:21:18.6900] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-08-10 17:21:18.7049] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-08-10 17:21:18.7209] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-08-10 17:21:18.7349] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-08-10 17:21:18.7817] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-08-10 17:21:18.7817] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-08-10 17:21:18.7987] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-08-10 17:21:18.7987] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-08-10 17:21:19.0310] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-08-10 17:21:19.4630] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-08-10 17:21:19.5941] [ERROR] [Akka.Actor.OneForOneStrategy] Exception has been thrown by the target of an invocation. System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation. ---> System.Net.HttpListenerException: The process cannot access the file because it is being used by another process
+   at System.Net.HttpListener.AddAllPrefixes()
+   at System.Net.HttpListener.Start()
+   at Microsoft.Owin.Host.HttpListener.OwinHttpListener.Start(HttpListener listener, Func`2 appFunc, IList`1 addresses, IDictionary`2 capabilities, Func`2 loggerFactory)
+   at Microsoft.Owin.Host.HttpListener.OwinServerFactory.Create(Func`2 app, IDictionary`2 properties)
+   --- End of inner exception stack trace ---
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Object[] arguments, Signature sig, Boolean constructor)
+   at System.Reflection.RuntimeMethodInfo.UnsafeInvokeInternal(Object obj, Object[] parameters, Object[] arguments)
+   at System.Reflection.RuntimeMethodInfo.Invoke(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at Microsoft.Owin.Hosting.ServerFactory.ServerFactoryAdapter.Create(IAppBuilder builder)
+   at Microsoft.Owin.Hosting.Engine.HostingEngine.StartServer(StartContext context)
+   at Microsoft.Owin.Hosting.Engine.HostingEngine.Start(StartContext context)
+   at Microsoft.Owin.Hosting.Starter.DirectHostingStarter.Start(StartOptions options)
+   at Microsoft.Owin.Hosting.Starter.HostingStarter.Start(StartOptions options)
+   at Microsoft.Owin.Hosting.WebApp.StartImplementation(IServiceProvider services, StartOptions options)
+   at Microsoft.Owin.Hosting.WebApp.Start(StartOptions options)
+   at Microsoft.Owin.Hosting.WebApp.Start[TStartup](StartOptions options)
+   at Microsoft.Owin.Hosting.WebApp.Start[TStartup](String url)
+   at BackendServer.BootstrapActor.<onDBReady>d__10.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\BootstrapActor.cs:line 80
+[2025-08-10 17:23:15.9315] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-08-10 17:23:16.2027] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-08-10 17:23:16.3483] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-08-10 17:23:16.3483] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-08-10 17:23:16.3613] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-08-10 17:23:16.3772] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-08-10 17:23:16.3932] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-08-10 17:23:16.4411] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-08-10 17:23:16.4411] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-08-10 17:23:16.4580] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-08-10 17:23:16.4580] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-08-10 17:23:16.6755] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-08-10 17:23:17.1159] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-08-10 17:24:43.6980] [INFO] [BackendServer.UserActor] devuser001 has been logged in successfully 

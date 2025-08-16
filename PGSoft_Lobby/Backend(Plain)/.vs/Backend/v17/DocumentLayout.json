@@ -1,0 +1,296 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|e:\\project\\004.slot\\source\\pgsoft\\pgsoft_code\\backend(plain)\\backendserver\\config.hocon||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\config.hocon||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|e:\\project\\004.slot\\source\\pgsoft\\pgsoft_code\\backend(plain)\\backendserver\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|e:\\project\\004.slot\\source\\pgsoft\\pgsoft_code\\backend(plain)\\backendserver\\httpservice\\pgwebapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\httpservice\\pgwebapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\backendserver\\httpservice\\pgjackpotapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\httpservice\\pgjackpotapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\backendserver\\database\\dbwriteworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\database\\dbwriteworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\backendserver\\database\\dbproxywriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\database\\dbproxywriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\backendserver\\database\\dbproxyreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\database\\dbproxyreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\backendserver\\database\\dbproxymonitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\database\\dbproxymonitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\backendserver\\database\\dbproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\database\\dbproxy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\backendserver\\gamelogics\\baseclasses\\basepgslotgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\gamelogics\\baseclasses\\basepgslotgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\backendserver\\gamelogics\\igamelogicactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\gamelogics\\igamelogicactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\backendserver\\gamelogics\\gameconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\gamelogics\\gameconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\backendserver\\user\\useractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\user\\useractor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\backendserver\\httpservice\\httpworkactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\httpservice\\httpworkactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\backendserver\\httpservice\\pggameapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\httpservice\\pggameapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\backendserver\\database\\writersnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\database\\writersnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\backendserver\\httpservice\\lobbyapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A84F825-2D14-46C7-84F0-6FC94A5B050B}|BackendServer\\BackendServer.csproj|solutionrelative:backendserver\\httpservice\\lobbyapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "config.hocon",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\config.hocon",
+              "RelativeDocumentMoniker": "BackendServer\\config.hocon",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\config.hocon",
+              "RelativeToolTip": "BackendServer\\config.hocon",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-10T14:22:47.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\App.config",
+              "RelativeDocumentMoniker": "BackendServer\\App.config",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\App.config",
+              "RelativeToolTip": "BackendServer\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-10T14:22:44.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PGJackpotApiController.cs",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\HTTPService\\PGJackpotApiController.cs",
+              "RelativeDocumentMoniker": "BackendServer\\HTTPService\\PGJackpotApiController.cs",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\HTTPService\\PGJackpotApiController.cs",
+              "RelativeToolTip": "BackendServer\\HTTPService\\PGJackpotApiController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T11:56:35.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GameConfig.cs",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\GameLogics\\GameConfig.cs",
+              "RelativeDocumentMoniker": "BackendServer\\GameLogics\\GameConfig.cs",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\GameLogics\\GameConfig.cs",
+              "RelativeToolTip": "BackendServer\\GameLogics\\GameConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:54:34.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WriterSnapshot.cs",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\Database\\WriterSnapshot.cs",
+              "RelativeDocumentMoniker": "BackendServer\\Database\\WriterSnapshot.cs",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\Database\\WriterSnapshot.cs",
+              "RelativeToolTip": "BackendServer\\Database\\WriterSnapshot.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAkwJMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:57:59.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HTTPWorkActor.cs",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\HTTPService\\HTTPWorkActor.cs",
+              "RelativeDocumentMoniker": "BackendServer\\HTTPService\\HTTPWorkActor.cs",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\HTTPService\\HTTPWorkActor.cs",
+              "RelativeToolTip": "BackendServer\\HTTPService\\HTTPWorkActor.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAywFcAAAB6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T12:29:25.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DBWriteWorker.cs",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\Database\\DBWriteWorker.cs",
+              "RelativeDocumentMoniker": "BackendServer\\Database\\DBWriteWorker.cs",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\Database\\DBWriteWorker.cs",
+              "RelativeToolTip": "BackendServer\\Database\\DBWriteWorker.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAuwDoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T11:50:05.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserActor.cs",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\User\\UserActor.cs",
+              "RelativeDocumentMoniker": "BackendServer\\User\\UserActor.cs",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\User\\UserActor.cs",
+              "RelativeToolTip": "BackendServer\\User\\UserActor.cs",
+              "ViewState": "AgIAAJYBAAAAAAAAAAAUwKABAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:58:36.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PGGameApiController.cs",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\HTTPService\\PGGameApiController.cs",
+              "RelativeDocumentMoniker": "BackendServer\\HTTPService\\PGGameApiController.cs",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\HTTPService\\PGGameApiController.cs",
+              "RelativeToolTip": "BackendServer\\HTTPService\\PGGameApiController.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAiwH4AAACBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T12:28:12.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DBProxyWriter.cs",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\Database\\DBProxyWriter.cs",
+              "RelativeDocumentMoniker": "BackendServer\\Database\\DBProxyWriter.cs",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\Database\\DBProxyWriter.cs",
+              "RelativeToolTip": "BackendServer\\Database\\DBProxyWriter.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAmwFIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T11:49:57.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PGWebApiController.cs",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\HTTPService\\PGWebApiController.cs",
+              "RelativeDocumentMoniker": "BackendServer\\HTTPService\\PGWebApiController.cs",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\HTTPService\\PGWebApiController.cs",
+              "RelativeToolTip": "BackendServer\\HTTPService\\PGWebApiController.cs",
+              "ViewState": "AgIAAEMBAAAAAAAAAAAAAEIBAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T08:51:19.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DBProxyMonitor.cs",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\Database\\DBProxyMonitor.cs",
+              "RelativeDocumentMoniker": "BackendServer\\Database\\DBProxyMonitor.cs",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\Database\\DBProxyMonitor.cs",
+              "RelativeToolTip": "BackendServer\\Database\\DBProxyMonitor.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAuwDYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T16:00:36.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BasePGSlotGame.cs",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\GameLogics\\BaseClasses\\BasePGSlotGame.cs",
+              "RelativeDocumentMoniker": "BackendServer\\GameLogics\\BaseClasses\\BasePGSlotGame.cs",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\GameLogics\\BaseClasses\\BasePGSlotGame.cs",
+              "RelativeToolTip": "BackendServer\\GameLogics\\BaseClasses\\BasePGSlotGame.cs",
+              "ViewState": "AgIAAF4CAAAAAAAAAAAywF4CAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:54:56.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DBProxy.cs",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\Database\\DBProxy.cs",
+              "RelativeDocumentMoniker": "BackendServer\\Database\\DBProxy.cs",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\Database\\DBProxy.cs",
+              "RelativeToolTip": "BackendServer\\Database\\DBProxy.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAcwCwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T15:49:27.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DBProxyReader.cs",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\Database\\DBProxyReader.cs",
+              "RelativeDocumentMoniker": "BackendServer\\Database\\DBProxyReader.cs",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\Database\\DBProxyReader.cs",
+              "RelativeToolTip": "BackendServer\\Database\\DBProxyReader.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwCYAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:56:09.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IGameLogicActor.cs",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\GameLogics\\IGameLogicActor.cs",
+              "RelativeDocumentMoniker": "BackendServer\\GameLogics\\IGameLogicActor.cs",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\GameLogics\\IGameLogicActor.cs",
+              "RelativeToolTip": "BackendServer\\GameLogics\\IGameLogicActor.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAkwHIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T08:54:44.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LobbyApiController.cs",
+              "DocumentMoniker": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\HTTPService\\LobbyApiController.cs",
+              "RelativeDocumentMoniker": "BackendServer\\HTTPService\\LobbyApiController.cs",
+              "ToolTip": "E:\\project\\004.Slot\\Source\\PGSoft\\PGSoft_Code\\Backend(Plain)\\BackendServer\\HTTPService\\LobbyApiController.cs",
+              "RelativeToolTip": "BackendServer\\HTTPService\\LobbyApiController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAtwJoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T16:00:42.774Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

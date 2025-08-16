@@ -1,0 +1,157 @@
+[2025-07-10 10:42:33.9770] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-10 10:42:35.0506] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-10 10:42:35.5094] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 10:42:35.5094] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 10:42:35.5293] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-10 10:42:35.5463] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-10 10:42:35.5552] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-10 10:42:35.6092] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-10 10:42:35.6092] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-10 10:42:35.6331] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-10 18:41:21.5461] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-10 18:41:22.6458] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-10 18:41:22.8555] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:41:22.8555] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:41:22.8725] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-10 18:41:22.8884] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-10 18:41:22.9053] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-10 18:41:22.9622] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-10 18:41:22.9622] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-10 18:41:22.9791] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-10 18:48:42.5826] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-10 18:48:42.9020] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-10 18:48:43.0696] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:48:43.0696] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:48:43.0846] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-10 18:48:43.1025] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-10 18:48:43.1165] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-10 18:48:43.1603] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-10 18:48:43.1623] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-10 18:48:43.2143] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-10 18:49:34.2100] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-10 18:49:34.5211] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-10 18:49:34.7266] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:49:34.7266] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:49:34.7406] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-10 18:49:34.7565] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-10 18:49:34.7914] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-10 18:49:34.8303] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-10 18:49:34.8303] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-10 18:49:34.8722] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-10 18:49:59.2053] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-10 18:49:59.4733] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-10 18:49:59.6339] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:49:59.6339] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:49:59.6509] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-10 18:49:59.6678] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-10 18:49:59.6878] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-10 18:50:20.5200] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-10 18:50:20.5210] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-10 18:50:20.5399] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-10 18:52:08.7220] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-10 18:52:09.0222] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-10 18:52:09.1622] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:52:09.1622] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:52:09.1622] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-10 18:52:09.1931] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-10 18:52:30.2521] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-10 18:52:30.2840] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-10 18:52:30.2840] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-10 18:52:30.3009] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-10 18:53:08.4895] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-10 18:53:08.8235] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-10 18:53:08.9787] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:53:08.9787] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:53:08.9927] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-10 18:53:09.0076] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-10 18:53:12.5875] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-10 18:53:15.1174] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-10 18:53:15.1174] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-10 18:53:17.5567] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-10 18:54:12.9848] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-10 18:54:13.3379] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-10 18:54:13.5084] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:54:13.5084] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:54:13.5224] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-10 18:54:13.5393] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-10 18:54:13.5543] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-10 18:54:25.9584] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-10 18:54:25.9584] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-10 18:54:25.9993] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-10 18:54:37.4133] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-10 18:54:37.7055] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-10 18:54:37.8521] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:54:37.8521] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:54:37.8661] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-10 18:54:37.8840] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-10 18:54:37.9000] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-10 18:54:40.9984] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-10 18:54:40.9984] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-10 18:54:41.0364] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-10 18:59:17.5805] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-10 18:59:17.8344] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-10 18:59:17.9930] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:59:17.9930] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 18:59:18.0080] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-10 18:59:18.0239] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-10 18:59:18.0399] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-10 18:59:32.2348] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-10 18:59:32.2348] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-10 18:59:33.0360] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-10 18:59:40.4136] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [7223.93] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-10 18:59:40.4712] [ERROR] [BackendServer.Database.DBWriteWorker] Exception has been occured in DBWriteWorker::insertPGGameHistory Akka.Actor.AskTimeoutException: Timeout after 00:00:05 seconds
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Akka.Actor.Futures.<Ask>d__8.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at Akka.Actor.Futures.<Ask>d__6`1.MoveNext()
+--- End of stack trace from previous location where exception was thrown ---
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   at System.Runtime.CompilerServices.TaskAwaiter`1.GetResult()
+   at BackendServer.Database.DBWriteWorker.<insertPGGameHistory>d__11.MoveNext() in E:\project\004.Slot\Source\PGSoft\PGSoft_Code\Backend(Plain)\BackendServer\Database\DBWriteWorker.cs:line 240 
+[2025-07-10 18:59:47.3131] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [5901.26] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-10 19:00:43.3305] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-10 19:00:43.6738] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-10 19:00:43.8564] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 19:00:43.8564] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 19:00:43.8713] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-10 19:00:43.8893] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-10 19:00:43.9062] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-10 19:00:47.5555] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-10 19:00:47.5555] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-10 19:00:50.3686] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-10 19:00:53.6708] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [2286.8868] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-10 19:03:07.5149] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-10 19:03:07.7542] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-10 19:03:07.9432] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 19:03:07.9432] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 19:03:07.9582] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-10 19:03:07.9761] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-10 19:03:07.9931] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-10 19:03:11.2702] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-10 19:03:11.2712] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-10 19:03:11.2872] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-10 19:03:11.4089] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-10 19:03:12.0563] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-10 19:03:12.2797] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [3269.6534] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-10 19:03:13.1712] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-10 19:03:18.1018] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [5821.1615] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-10 19:03:23.6373] [INFO] [BackendServer.CommService] Starting Connect Service... 
+[2025-07-10 19:03:24.0671] [INFO] [remoting (akka://gitigaming)] Starting remoting 
+[2025-07-10 19:03:24.2686] [INFO] [remoting (akka://gitigaming)] Remoting started; listening on addresses : [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 19:03:24.2706] [INFO] [remoting (akka://gitigaming)] Remoting now listens on addresses: [akka.tcp://gitigaming@127.0.0.1:4055] 
+[2025-07-10 19:03:24.2706] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Starting up... 
+[2025-07-10 19:03:24.3065] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Started up successfully 
+[2025-07-10 19:03:24.3334] [INFO] [BackendServer.BootstrapActor] Initializing database proxy... 
+[2025-07-10 19:03:24.3713] [INFO] [Cluster (akka://gitigaming)] Cluster Node [1.0.0] - Node [akka.tcp://gitigaming@127.0.0.1:4055] is JOINING itself (with roles [], version [1.0.0]) and forming a new cluster 
+[2025-07-10 19:03:24.3713] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - is the new leader among reachable nodes (more leaders may exist) 
+[2025-07-10 19:03:24.3882] [INFO] [Cluster (akka://gitigaming)] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Leader is moving node [akka.tcp://gitigaming@127.0.0.1:4055] to [Up] 
+[2025-07-10 19:03:24.4052] [INFO] [BackendServer.BootstrapActor] Database Proxy has been successfully initialized. 
+[2025-07-10 19:03:24.6067] [INFO] [BackendServer.BootstrapActor] started loading game database.... 
+[2025-07-10 19:03:25.0734] [INFO] [BackendServer.BootstrapActor] completed loading of game database successfully. 
+[2025-07-10 19:05:06.1406] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [4994.4236] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-10 19:05:10.5092] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [2955.5579] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
+[2025-07-10 19:09:20.9182] [WARN] [Akka.Cluster.ClusterHeartbeatSender] Cluster Node [akka.tcp://gitigaming@127.0.0.1:4055] - Scheduled sending of heartbeat was delayed. Previous heartbeat was sent [250406.0238] ms ago, expected interval is [1000] ms. This may cause failure detection to mark members as unreachable. The reason can be thread starvation, e.g. by running blocking tasks on the default dispatcher, CPU overload, or GC. 
